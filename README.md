@@ -98,6 +98,14 @@
 
 ---
 
+## 🎮 Browser Games
+
+I also develop free HTML5 browser games, including arcade racing, train dispatch and logic puzzles, through original and collaborative projects.
+
+[Play my free browser games on itch.io](https://itch.io/c/8747461/free-browser-games-by-vishesh-jain)
+
+---
+
 ## 🔗 Connect with Me
 
 <p align="left">
