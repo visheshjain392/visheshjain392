@@ -104,6 +104,10 @@ I also develop free HTML5 browser games, including arcade racing, train dispatch
 
 [Play my free browser games on itch.io](https://itch.io/c/8747461/free-browser-games-by-vishesh-jain)
 
+[Play my free games on Game Jolt](https://gamejolt.com/@visheshjain392)
+
+Recent releases: [Sablefolio Archive](https://gamejolt.com/games/sablefolio-archive/1139934) — turn-based stealth puzzles; [Kiteglass Anchorage](https://gamejolt.com/games/kiteglass-anchorage/1139937) — precision docking arcade challenges.
+
 ---
 
 ## 📊 Featured Analytics Service
