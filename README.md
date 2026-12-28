@@ -106,6 +106,12 @@ I also develop free HTML5 browser games, including arcade racing, train dispatch
 
 ---
 
+## 📊 Featured Analytics Service
+
+[Excel sales report reconciliation against a CSV export](https://contra.com/s/PvQBbROB-reconcile-your-excel-sales-report-against-a-csv-export) — scoped spreadsheet checks for order IDs, totals and reporting discrepancies, with a clear exception summary.
+
+---
+
 ## 🔗 Connect with Me
 
 <p align="left">
