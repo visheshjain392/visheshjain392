@@ -8,6 +8,14 @@
 - 📱 Phone: **+91 86020 83827**
 - 🌐 Portfolio: **https://vishesh-jain-data-vqimns1.gamma.site/**
 
+## 📊 Featured Analytics Service
+
+[Excel sales report reconciliation against a CSV export](https://contra.com/s/PvQBbROB-reconcile-your-excel-sales-report-against-a-csv-export) — scoped spreadsheet checks for order IDs, totals and reporting discrepancies, with a clear exception summary.
+
+See the [self-initiated Excel reconciliation case study](https://contra.com/p/cAk7sbLB-excel-sales-reconciliation-finding-a-missing-dollar150-order): a fictional 30-order export and a 29-order report differ by $150. The example shows how to identify the missing order and document the exception; it is not a client result.
+
+---
+
 ## 🛠️ Data Analytics, Data Science & AI
 
 <p align="left">
@@ -107,12 +115,6 @@ I also develop free HTML5 browser games, including arcade racing, train dispatch
 [Play my free games on Game Jolt](https://gamejolt.com/@visheshjain392)
 
 Recent releases: [Sablefolio Archive](https://gamejolt.com/games/sablefolio-archive/1139934) — turn-based stealth puzzles; [Kiteglass Anchorage](https://gamejolt.com/games/kiteglass-anchorage/1139937) — precision docking arcade challenges.
-
----
-
-## 📊 Featured Analytics Service
-
-[Excel sales report reconciliation against a CSV export](https://contra.com/s/PvQBbROB-reconcile-your-excel-sales-report-against-a-csv-export) — scoped spreadsheet checks for order IDs, totals and reporting discrepancies, with a clear exception summary.
 
 ---
 
