@@ -22,6 +22,7 @@ See the [self-initiated Excel reconciliation case study](https://contra.com/p/cA
 - [Diwali Sales Analysis (Python)](https://github.com/visheshjain392/Sale-analysis-Python-data-analyst-project): all 28 notebook cells executed against a fictional six-row dataset, with eight assertions passed.
 
 These are learning and portfolio demonstrations, not client results. Review the individual project limitations and data-use terms before reuse.
+
 ---
 
 ## 🛠️ Data Analytics, Data Science & AI
