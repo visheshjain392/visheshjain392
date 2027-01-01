@@ -14,6 +14,14 @@
 
 See the [self-initiated Excel reconciliation case study](https://contra.com/p/cAk7sbLB-excel-sales-reconciliation-finding-a-missing-dollar150-order): a fictional 30-order export and a 29-order report differ by $150. The example shows how to identify the missing order and document the exception; it is not a client result.
 
+
+### Selected analytics portfolio
+
+- [Sales Dashboard (Power BI)](https://github.com/visheshjain392/Sales-Dashboard): saved dashboard preview showing sales trends, KPIs and product and region comparisons; live refresh is unverified.
+- [Customer Shopping Behavior (PostgreSQL / Power BI)](https://github.com/visheshjain392/Customer-Shopping-Behavior-Analysis): credited tutorial adaptation, with separate synthetic SQL checks for discount percentages and subscription-rate comparisons.
+- [Diwali Sales Analysis (Python)](https://github.com/visheshjain392/Sale-analysis-Python-data-analyst-project): all 28 notebook cells executed against a fictional six-row dataset, with eight assertions passed.
+
+These are learning and portfolio demonstrations, not client results. Review the individual project limitations and data-use terms before reuse.
 ---
 
 ## 🛠️ Data Analytics, Data Science & AI
